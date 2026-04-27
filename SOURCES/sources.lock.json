@@ -1,0 +1,42 @@
+{
+  "counts": {
+    "patches": 0,
+    "sources": 1,
+    "total": 1
+  },
+  "items": [
+    {
+      "dst_name": "libSM-1.2.6.tar.xz",
+      "gost12": "f73dac7ae787955326407c80554f915999908d182bf0f30960943c077644afd2",
+      "index": 0,
+      "kind": "Source",
+      "pool_path": "libSM-1.2.6.tar.xz",
+      "remote_url": "https://www.x.org/pub/individual/lib/libSM-1.2.6.tar.xz",
+      "sha256": "be7c0abdb15cbfd29ac62573c1c82e877f9d4047ad15321e7ea97d1e43d835be",
+      "size": 314040,
+      "token": "https://www.x.org/pub/individual/lib/libSM-1.2.6.tar.xz",
+      "wanted": "libSM-1.2.6.tar.xz"
+    }
+  ],
+  "lock_format": 2,
+  "package": {
+    "dir": "libSM",
+    "dir_policy": "spec-basename",
+    "epoch": null,
+    "evr": "1.2.6-1",
+    "name": "libSM",
+    "release": "1",
+    "version": "1.2.6"
+  },
+  "rpmspec_context": {
+    "defines": [],
+    "with": [],
+    "without": []
+  },
+  "spec": {
+    "file": "libSM.spec",
+    "gost12": "96268c293ccd983a2685e1397611f1653115a9ac93f4f9e18fc8a9d59183f54f",
+    "preprocessed_sha256": "feb9ee9a02b0ecf8aa0be9bc70ae42147915e96a56fef7dc55e25deaf1dfc259",
+    "sha256": "c5e224c76e3e7a0e920e82e84e07548223394cf3dbb783f2b96d86290aa4b312"
+  }
+}

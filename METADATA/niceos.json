@@ -1,0 +1,106 @@
+{
+  "cpe_candidates": [
+    {
+      "confidence": 0.15,
+      "cpe": "cpe:2.3:a:libsm:libsm:*:*:*:*:*:*:*:*",
+      "reason": "fallback package name"
+    }
+  ],
+  "dependencies_from_spec": {
+    "BuildRequires": [
+      "autoconf",
+      "automake",
+      "libICE-devel",
+      "libtool",
+      "make",
+      "pkgconfig",
+      "xmlto",
+      "xorg-x11-proto-devel",
+      "xorg-x11-util-macros",
+      "xorg-x11-xtrans-devel >= 1.0.3-4"
+    ],
+    "Requires": [
+      "libSM = 1.2.6-1"
+    ]
+  },
+  "generator": {
+    "name": "mkcore.py",
+    "vendor": "NiceSOFT",
+    "version": "4.0"
+  },
+  "identifiers": {
+    "purl_rpm": "pkg:rpm/libSM@1.2.6-1"
+  },
+  "language_ecosystems": {
+    "pypi": {
+      "enabled": false,
+      "name": null,
+      "version": null
+    }
+  },
+  "last_diff_summary": {
+    "has_changes": false,
+    "sources_added": 0,
+    "sources_changed_same_name": 0,
+    "sources_removed": 0,
+    "spec_changed": false
+  },
+  "lock_sha256": "99240bf50e9fe7d410686ea4d3f22a2f9a4851d2aaa6a6bde15c5e8987a7c6bf",
+  "metadata_format": 2,
+  "package_dir": "libSM",
+  "package_dir_policy": "spec-basename",
+  "paths": {
+    "change_report": "METADATA/change-report.json",
+    "extra_gost_manifest": "SOURCES/sources.extra.gost",
+    "extra_sha256_manifest": "SOURCES/sources.extra.sha256",
+    "gost_manifest": "SOURCES/sources.gost",
+    "grype": null,
+    "lock": "SOURCES/sources.lock.json",
+    "openvex": null,
+    "sbom": "SBOM/sbom.cdx.json",
+    "sha256_manifest": "SOURCES/sources.sha256",
+    "sources_dir": "SOURCES",
+    "spec": "SPECS/libSM.spec",
+    "trivy": null,
+    "vulns_summary": null
+  },
+  "sources": {
+    "items": [
+      {
+        "dst_name": "libSM-1.2.6.tar.xz",
+        "gost12": "f73dac7ae787955326407c80554f915999908d182bf0f30960943c077644afd2",
+        "index": 0,
+        "kind": "Source",
+        "pool_path": "libSM-1.2.6.tar.xz",
+        "remote_url": "https://www.x.org/pub/individual/lib/libSM-1.2.6.tar.xz",
+        "sha256": "be7c0abdb15cbfd29ac62573c1c82e877f9d4047ad15321e7ea97d1e43d835be",
+        "size": 314040,
+        "token": "https://www.x.org/pub/individual/lib/libSM-1.2.6.tar.xz",
+        "wanted": "libSM-1.2.6.tar.xz"
+      }
+    ],
+    "patches_total": 0,
+    "sources_total": 1,
+    "total": 1
+  },
+  "spec": {
+    "epoch": null,
+    "evr": "1.2.6-1",
+    "gost12": "96268c293ccd983a2685e1397611f1653115a9ac93f4f9e18fc8a9d59183f54f",
+    "license": "MIT AND MIT-open-group",
+    "name_tag": "libSM",
+    "preprocessed_sha256": "feb9ee9a02b0ecf8aa0be9bc70ae42147915e96a56fef7dc55e25deaf1dfc259",
+    "release": "1",
+    "sha256": "c5e224c76e3e7a0e920e82e84e07548223394cf3dbb783f2b96d86290aa4b312",
+    "summary": "Library for X11 session management",
+    "url": "http://www.x.org",
+    "version": "1.2.6"
+  },
+  "upstream_hints": {
+    "github": [],
+    "gitlab": [],
+    "hosts": [
+      "www.x.org"
+    ]
+  }
+}

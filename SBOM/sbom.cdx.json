@@ -1,0 +1,118 @@
+{
+  "bomFormat": "CycloneDX",
+  "components": [
+    {
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "http://www.x.org"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "MIT AND MIT-open-group"
+          }
+        }
+      ],
+      "name": "libSM",
+      "properties": [
+        {
+          "name": "niceos:package_dir",
+          "value": "libSM"
+        },
+        {
+          "name": "niceos:evr",
+          "value": "1.2.6-1"
+        },
+        {
+          "name": "niceos:spec_sha256",
+          "value": "c5e224c76e3e7a0e920e82e84e07548223394cf3dbb783f2b96d86290aa4b312"
+        },
+        {
+          "name": "niceos:lock_sha256",
+          "value": "99240bf50e9fe7d410686ea4d3f22a2f9a4851d2aaa6a6bde15c5e8987a7c6bf"
+        }
+      ],
+      "purl": "pkg:rpm/libSM@1.2.6-1",
+      "type": "library",
+      "version": "1.2.6-1"
+    },
+    {
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "be7c0abdb15cbfd29ac62573c1c82e877f9d4047ad15321e7ea97d1e43d835be"
+        }
+      ],
+      "name": "libSM-1.2.6.tar.xz",
+      "properties": [
+        {
+          "name": "niceos:source_kind",
+          "value": "Source"
+        },
+        {
+          "name": "niceos:source_index",
+          "value": "0"
+        },
+        {
+          "name": "niceos:source_token",
+          "value": "https://www.x.org/pub/individual/lib/libSM-1.2.6.tar.xz"
+        },
+        {
+          "name": "niceos:pool_path",
+          "value": "libSM-1.2.6.tar.xz"
+        }
+      ],
+      "type": "file"
+    }
+  ],
+  "metadata": {
+    "component": {
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "http://www.x.org"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "MIT AND MIT-open-group"
+          }
+        }
+      ],
+      "name": "libSM",
+      "properties": [
+        {
+          "name": "niceos:package_dir",
+          "value": "libSM"
+        },
+        {
+          "name": "niceos:evr",
+          "value": "1.2.6-1"
+        },
+        {
+          "name": "niceos:spec_sha256",
+          "value": "c5e224c76e3e7a0e920e82e84e07548223394cf3dbb783f2b96d86290aa4b312"
+        },
+        {
+          "name": "niceos:lock_sha256",
+          "value": "99240bf50e9fe7d410686ea4d3f22a2f9a4851d2aaa6a6bde15c5e8987a7c6bf"
+        }
+      ],
+      "purl": "pkg:rpm/libSM@1.2.6-1",
+      "type": "library",
+      "version": "1.2.6-1"
+    },
+    "tools": [
+      {
+        "name": "mkcore.py",
+        "vendor": "NiceSOFT",
+        "version": "4.0"
+      }
+    ]
+  },
+  "specVersion": "1.4",
+  "version": 1
+}
